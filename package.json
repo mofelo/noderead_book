@@ -1,0 +1,20 @@
+{
+  "name": "node-reader",
+  "version": "1.0.0",
+  "description": "A powerful node reader for traversing and querying tree structures",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "node examples/basic-usage.js"
+  },
+  "keywords": [
+    "node",
+    "reader",
+    "tree",
+    "traversal",
+    "query"
+  ],
+  "author": "",
+  "license": "MIT"
+}
